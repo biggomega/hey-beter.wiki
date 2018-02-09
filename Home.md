@@ -1,0 +1,1 @@
+[Hey Beter Wiki](https://github.com/biggomega/hey-beter/wiki/Hey-Beter-Wiki)
