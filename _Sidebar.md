@@ -1,1 +1,2 @@
-yo
+# Hey Beter!
+I hope you have as much fun with this extension as I did making it. I love and adore anyone who drops a quick rating, and I will keep updates going until I get bored and stop wasting time.
